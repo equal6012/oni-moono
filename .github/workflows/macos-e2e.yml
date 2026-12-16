@@ -14,8 +14,6 @@
 name: macOS game tests
 
 on:
-  schedule:
-    - cron: "41 4 * * *"
   push:
     branches: [master]
     paths:
